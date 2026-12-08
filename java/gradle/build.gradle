@@ -22,7 +22,7 @@ gatling {
 
 spotless {
   java {
-    palantirJavaFormat()
+    googleJavaFormat("2.0.0")
     importOrder("java|javax", "scala", "io.gatling", "", "\\#")
     removeUnusedImports()
     trimTrailingWhitespace()
