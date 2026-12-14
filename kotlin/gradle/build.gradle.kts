@@ -1,7 +1,7 @@
 plugins {
   idea
   kotlin("jvm")               version "2.5.0"
-  kotlin("plugin.allopen")    version "2.4.21"
+  kotlin("plugin.allopen")    version "2.5.0"
 
   id("com.diffplug.spotless") version "8.12.0"
   id("io.gatling.gradle")     version "3.16.1"
