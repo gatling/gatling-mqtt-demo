@@ -4,7 +4,7 @@ plugins {
   kotlin("plugin.allopen")    version "2.5.0"
 
   id("com.diffplug.spotless") version "8.12.0"
-  id("io.gatling.gradle")     version "3.16.1"
+  id("io.gatling.gradle")     version "3.17.0"
 }
 
 tasks.withType(JavaCompile::class) {
@@ -22,7 +22,7 @@ repositories {
 }
 
 dependencies {
-  gatlingImplementation("io.gatling:gatling-mqtt-java:3.16.1")
+  gatlingImplementation("io.gatling:gatling-mqtt-java:3.17.0")
 }
 
 gatling {
